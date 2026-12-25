@@ -38,10 +38,17 @@ Smörgåsbord is a Wabbajack Mod List that uses ModOrganizer 2 (MO2) to deliver 
 🎮 Legal copy of 7 Days to Die (correct version)
 
 
-📦 VC++ Redistributable
-
+### 📦 VC++ Redistributable
 
 https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+### .NET Runtime 10.0.16	
+
+You need .NET Runtime v10.0.16. 
+
+Not SDK! Not ASP! Not Desktop!
+
+https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-10.0.16-windows-x64-installer
 
 
 ## 🌐 Step 1 – Create NexusMods Account
