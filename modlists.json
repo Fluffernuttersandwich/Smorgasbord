@@ -20,7 +20,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Fluffernuttersandwich/Smorgasbord/main/Smorg5.webp",
       "readme": "https://raw.githubusercontent.com/Fluffernuttersandwich/Smorgasbord/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Smorgasbord.wabbajack_c456e8f5-f68a-49b5-b976-18e1454a4078",
+      "download": "https://authored-files.wabbajack.org/Smorgasbord.wabbajack_0aea4a0c-d880-4b45-b7d0-0a6e2e389ea5",
       "machineURL": "Smorgasbord",
       "discordURL": "https://discord.gg/WpVPJWj7Xk",
       "websiteURL": "https://github.com/Fluffernuttersandwich/Smorgasbord",
@@ -32,17 +32,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "z8S3jMMT0ds=",
-      "Size": 8234140,
+      "Hash": "waeYE2H16yE=",
+      "Size": 7988285,
       "NumberOfArchives": 575,
-      "SizeOfArchives": 41369380223,
-      "NumberOfInstalledFiles": 61445,
-      "SizeOfInstalledFiles": 47032133261,
-      "TotalSize": 88401513484
+      "SizeOfArchives": 41369813071,
+      "NumberOfInstalledFiles": 61449,
+      "SizeOfInstalledFiles": 47032972240,
+      "TotalSize": 88402785311
     },
-    "version": "3.5.0.59",
+    "version": "3.5.0.60",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-24T05:53:07.7859596Z",
+    "dateUpdated": "2026-12-26T01:37:37.5839772Z",
     "repositoryName": "Smorgasbord"
   }
 ]
